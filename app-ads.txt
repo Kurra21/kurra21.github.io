@@ -1,0 +1,4 @@
+# Replace pub-0000000000000000 with your real Google AdMob Publisher ID
+# (found in AdMob -> Settings -> Account information -> Publisher ID)
+# Required by Google AdMob at the root of your Google Play developer website.
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
