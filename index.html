@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Your Studio Name — Indie Mobile Games</title>
-  <meta name="description" content="Official developer website for BlockDrop and upcoming Android arcade & puzzle games." />
+  <title>Your Studio Name — Indie Mobile Games &amp; Apps</title>
+  <meta name="description" content="Official developer website for BlockDrop, Pocket Gravity, Sky Salvage, and TiltMaster on Android." />
   <style>
     :root {
       --bg: #080d1a;
@@ -194,11 +194,17 @@
       max-width: 620px;
     }
 
-    /* Games Grid */
+    /* Games & Apps Grid */
     .games-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 20px;
+    }
+
+    @media (max-width: 720px) {
+      .games-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     .card {
@@ -240,10 +246,15 @@
       border: 1px solid rgba(52, 211, 153, 0.35);
     }
 
-    .badge.soon {
-      background: rgba(251, 191, 36, 0.14);
-      color: var(--amber);
-      border-color: rgba(251, 191, 36, 0.35);
+    .game-icon.emerald {
+      background: linear-gradient(135deg, #071912, #0d3b2a);
+      border-color: rgba(52, 211, 153, 0.45);
+    }
+
+    .badge.mature {
+      background: rgba(168, 85, 247, 0.16);
+      color: #d8b4fe;
+      border-color: rgba(168, 85, 247, 0.42);
     }
 
     .card h3 {
@@ -360,7 +371,7 @@
       <a class="logo" href="#home">YOUR STUDIO</a>
       <nav aria-label="Main navigation">
         <a class="nav-btn active" href="#home">Home</a>
-        <a class="nav-btn" href="#games">Games</a>
+        <a class="nav-btn" href="#games">Apps &amp; Games</a>
         <a class="nav-btn" href="#about">About Us</a>
         <a class="nav-btn" href="#contact">Contact Us</a>
         <a class="nav-btn" href="privacy.html">Privacy Policy</a>
@@ -370,27 +381,27 @@
 
   <!-- HOME SECTION -->
   <section id="home" class="hero">
-    <span class="pill">Android Indie Game Studio</span>
-    <h1>Simple, Fast &amp; Fun Mobile Games</h1>
+    <span class="pill">Android Indie Studio</span>
+    <h1>Simple, Fast &amp; Polished Android Games &amp; Apps</h1>
     <p>
-      We build lightweight, polished arcade and puzzle games for modern Android phones and tablets—designed for smooth touch controls and instant fun anywhere.
+      We build lightweight, modern Android games and companion apps—from crisp arcade puzzles and 3D airship adventures to 3D poker strategy tools—crafted for smooth touch controls anywhere.
     </p>
     <div class="cta-row">
-      <a class="btn-primary" href="#games">Explore Our Games</a>
+      <a class="btn-primary" href="#games">Explore Our Catalog</a>
       <a class="btn-secondary" href="#contact">Contact Us</a>
     </div>
   </section>
 
-  <!-- GAMES SECTION -->
+  <!-- GAMES & APPS SECTION -->
   <section id="games">
     <div class="section-header">
       <div class="section-tag">Our Catalog</div>
-      <h2>Games</h2>
-      <p>Play our latest releases on Google Play, with more arcade and puzzle titles on the way.</p>
+      <h2>Games &amp; Apps</h2>
+      <p>Explore our Android titles for Google Play—built with clean design, responsive controls, and modern Android support.</p>
     </div>
 
     <div class="games-grid">
-      <!-- GAME 1: BlockDrop -->
+      <!-- APP 1: BlockDrop -->
       <article class="card">
         <div class="card-top">
           <div class="game-icon" aria-hidden="true">🧱</div>
@@ -411,21 +422,67 @@
         </a>
       </article>
 
-      <!-- Duplicate this <article class="card"> block whenever you publish a new game -->
+      <!-- APP 2: Pocket Gravity -->
       <article class="card">
         <div class="card-top">
-          <div class="game-icon" aria-hidden="true">🎮</div>
-          <span class="badge soon">Coming Soon</span>
+          <div class="game-icon" aria-hidden="true">🪐</div>
+          <span class="badge">Android</span>
         </div>
-        <h3>Next Arcade Title</h3>
+        <h3>Pocket Gravity</h3>
         <p>
-          Our next mobile game is currently in development! Check back soon or reach out below to share ideas and feedback for what you'd like to play next.
+          A portrait gravity-flip space puzzle game with 100 solver-verified progressive levels across 5 sectors. Swipe in any direction to shift gravity, slide crates past plasma spikes, earn 3-star par ratings, and guide your astronaut to the escape pod.
         </p>
         <div class="feature-tags">
-          <span>In Development</span>
-          <span>Android</span>
+          <span>Gravity Puzzle</span>
+          <span>100 Levels</span>
+          <span>Android 7 – 16</span>
+          <span>Offline Ready</span>
         </div>
-        <a class="btn-secondary" href="#contact">Stay Updated</a>
+        <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.pocketgravity.game" target="_blank" rel="noopener">
+          Get on Google Play
+        </a>
+      </article>
+
+      <!-- APP 3: Sky Salvage -->
+      <article class="card">
+        <div class="card-top">
+          <div class="game-icon" aria-hidden="true">🛩️</div>
+          <span class="badge">Android</span>
+        </div>
+        <h3>Sky Salvage</h3>
+        <p>
+          A real-time 3D airship rescue adventure with smooth landscape one-thumb drag steering. Pilot through 50 levels across 5 sky regions, rescue stranded villagers, rebuild your Floating Town, and unlock earnable Captains and visual cosmetics.
+        </p>
+        <div class="feature-tags">
+          <span>3D Airship Rescue</span>
+          <span>50 Levels</span>
+          <span>Android 7 – 16</span>
+          <span>Cloud Save</span>
+        </div>
+        <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.skysalvage.game" target="_blank" rel="noopener">
+          Get on Google Play
+        </a>
+      </article>
+
+      <!-- APP 4: TiltMaster -->
+      <article class="card">
+        <div class="card-top">
+          <div class="game-icon emerald" aria-hidden="true">♠️</div>
+          <span class="badge mature">Android • 18+</span>
+        </div>
+        <h3>TiltMaster</h3>
+        <p>
+          A 3D Tournament &amp; Cash Table poker solver and tilt companion styled in black-and-emerald GTO visuals. Features live 3D 13&times;13 dynamic Villain hand range tables, Villain Nature &amp; ICM reads, brutal TiltMaster coaching, Session Guard tracking, and 60-second tilt resets.
+        </p>
+        <div class="feature-tags">
+          <span>Poker Solver</span>
+          <span>3D Range Matrix</span>
+          <span>Android 7 – 16</span>
+          <span>18+ Companion</span>
+        </div>
+        <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.tiltsolver.app" target="_blank" rel="noopener">
+          Get on Google Play
+        </a>
       </article>
     </div>
   </section>
@@ -468,7 +525,7 @@
       <div class="contact-info">
         <h3>Developer Support</h3>
         <p style="color: var(--muted);">
-          For support with BlockDrop or any of our Google Play games, email us directly or use the quick message form.
+          For support with BlockDrop, Pocket Gravity, Sky Salvage, TiltMaster, or any of our Google Play releases, email us directly or use the quick message form.
         </p>
         <div>
           <div style="color: var(--muted); font-size: 0.85rem;">Support Email</div>
@@ -496,7 +553,7 @@
       &copy; <span id="year"></span> Your Studio Name. All rights reserved.
       &bull;
       <a href="#home">Home</a>
-      <a href="#games">Games</a>
+      <a href="#games">Apps &amp; Games</a>
       <a href="#about">About Us</a>
       <a href="#contact">Contact Us</a>
       <a href="privacy.html">Privacy Policy</a>
@@ -528,7 +585,7 @@
     // Zero-backend mailto form handler (works 100% free on GitHub Pages / Netlify / Cloudflare Pages)
     document.getElementById("contactForm").addEventListener("submit", function (e) {
       e.preventDefault();
-      const supportEmail = "support@yourdomain.com"; // <-- Update to your real support email
+      const supportEmail = "gckurra@gmail.com";
       const name = document.getElementById("senderName").value.trim();
       const email = document.getElementById("senderEmail").value.trim();
       const msg = document.getElementById("senderMessage").value.trim();

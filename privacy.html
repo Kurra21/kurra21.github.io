@@ -34,6 +34,14 @@
     h2 { font-size: 1.2rem; margin-top: 26px; margin-bottom: 8px; color: var(--cyan); }
     p, li { color: var(--muted); margin-bottom: 10px; }
     ul { padding-left: 20px; }
+    strong { color: var(--text); }
+    code {
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--text);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
     .back { display: inline-block; margin-bottom: 20px; font-weight: 600; }
   </style>
 </head>
@@ -41,19 +49,26 @@
   <main>
     <a class="back" href="index.html">← Back to Home</a>
     <h1>Privacy Policy</h1>
-    <p><strong>Effective Date:</strong> December 25, 2026</p>
+    <p><strong>Effective Date:</strong> December 26, 2026</p>
     <p>
-      This Privacy Policy explains how <strong>Your Studio Name</strong> ("we", "our", or "us") handles information in our mobile games, including <strong>BlockDrop</strong>, distributed on Google Play.
+      This Privacy Policy explains how <strong>Your Studio Name</strong> ("we", "our", or "us") collects, uses, and protects information across our Android apps and games distributed on Google Play, including
+      <strong>BlockDrop</strong>, <strong>Pocket Gravity</strong>, <strong>Sky Salvage</strong>, and <strong>TiltMaster</strong>.
     </p>
 
-    <h2>1. Information We Collect</h2>
+    <h2>1. Information Stored Locally &amp; Optional Cloud Accounts</h2>
     <p>
-      We do not require account registration and do not directly collect personally identifiable information such as your name, address, or phone number inside our games. Game statistics (such as high scores) are stored locally on your device.
+      Core features across our apps store progress, preferences, and statistics locally on your device. Depending on the app and the optional features you choose to use, limited account or gameplay data may also be processed:
     </p>
+    <ul>
+      <li><strong>BlockDrop:</strong> Offline-first gameplay with high scores and settings stored locally on your device. No account registration is required.</li>
+      <li><strong>Pocket Gravity:</strong> Core gameplay works 100% offline with local level progress and star ratings. If you optionally sign in for global leaderboards, Firebase Authentication and Cloud Firestore store your email/user ID, display name, and level completion scores.</li>
+      <li><strong>Sky Salvage:</strong> Supports optional guest or Google Play Games Services sign-in using Firebase Authentication and Cloud Firestore to sync cloud saves, campaign progress, virtual item balances, purchase entitlements, and leaderboard scores.</li>
+      <li><strong>TiltMaster:</strong> Poker hand history, session logs, tilt check-ins, and optional profile details are stored locally on your device. We never sell your personal information.</li>
+    </ul>
 
     <h2>2. Advertising &amp; Third-Party Services (Google AdMob)</h2>
     <p>
-      Our games display advertisements powered by the <strong>Google Mobile Ads SDK (AdMob)</strong>, including banner, interstitial, and optional rewarded video ads. Google and its advertising partners may collect and process certain device information to serve and measure ads, including:
+      Our free-to-use apps and tiers display advertisements powered by the <strong>Google Mobile Ads SDK (AdMob)</strong>. Paid ad-free subscriptions (where offered, such as TiltMaster Pro/Elite and Sky Salvage Pro) disable ads while active. Google and its advertising partners may process certain device and usage information to serve and measure ads, including:
     </p>
     <ul>
       <li>Android Advertising ID (<code>AD_ID</code>)</li>
@@ -61,24 +76,35 @@
       <li>Device diagnostics, crash logs, and ad interaction metrics</li>
     </ul>
     <p>
-      Learn more about how Google uses data at
+      In <strong>TiltMaster</strong>, personalized ads remain off by default unless you explicitly opt in. Learn more about how Google handles data at
       <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google Privacy &amp; Terms</a>.
     </p>
 
-    <h2>3. Consent &amp; Your Privacy Choices</h2>
+    <h2>3. In-App Purchases &amp; Subscriptions (Google Play Billing)</h2>
     <p>
-      In regions where required (including the EEA, UK, and applicable US states), our apps use Google's User Messaging Platform (UMP) to request your consent before serving personalized ads. You can review or change your ad privacy choices anytime inside the app under <strong>Settings → Ad Privacy &amp; Consent Settings</strong>, or reset/delete your Android Advertising ID in your device's Android Settings.
+      <strong>Sky Salvage</strong> and <strong>TiltMaster</strong> offer optional in-app purchases and/or auto-renewing subscriptions (including 7-day free trials where indicated) processed exclusively through <strong>Google Play Billing</strong>. We receive non-sensitive purchase tokens and entitlement statuses to unlock features and prevent fraud; we never see or store your payment card or bank details. Subscriptions can be managed or canceled anytime in the Google Play Store app.
     </p>
 
-    <h2>4. Children's Privacy</h2>
+    <h2>4. Consent, Privacy Choices &amp; Data Deletion</h2>
     <p>
-      Our games are intended for a general audience aged 13 and older and are not directed to children under 13. We do not knowingly collect personal information from children under 13.
+      In regions where required (including the EEA, UK, and applicable US states), our apps use <strong>Google's User Messaging Platform (UMP)</strong> to request your consent before initializing personalized ads. You can manage your privacy preferences at any time:
     </p>
+    <ul>
+      <li>Review or update ad consent inside each app's <strong>Settings / Privacy &amp; Consent</strong> controls.</li>
+      <li>Reset or delete your Android Advertising ID in your device's Android Settings.</li>
+      <li>Export or permanently delete local data directly inside <strong>TiltMaster</strong> (under Account → Privacy), delete cloud account data inside <strong>Sky Salvage</strong>, or email us at <a href="mailto:gckurra@gmail.com">support@kurra21.github.io</a> to request deletion of any cloud profile or leaderboard data.</li>
+    </ul>
 
-    <h2>5. Contact Us</h2>
+    <h2>5. Age Requirements &amp; Children's Privacy</h2>
+    <ul>
+      <li><strong>BlockDrop, Pocket Gravity &amp; Sky Salvage:</strong> Intended for a general audience aged <strong>13 and older</strong> and not directed to children under 13. We do not knowingly collect personal information from children under 13.</li>
+      <li><strong>TiltMaster:</strong> Strictly intended for adults aged <strong>18 and older</strong> as a poker strategy, bankroll tracking, and tilt-management companion (no real-money gambling or wagering is offered).</li>
+    </ul>
+
+    <h2>6. Contact Us</h2>
     <p>
-      If you have questions about this Privacy Policy, please contact us at
-      <a href="mailto:support@yourdomain.com">support@kurra21.github.io</a>.
+      If you have questions about this Privacy Policy or wish to submit a data access or deletion request for any of our apps, please contact us at
+      <a href="mailto:gckurra@gmail.com">support@kurra21.github.io</a>.
     </p>
   </main>
 </body>
